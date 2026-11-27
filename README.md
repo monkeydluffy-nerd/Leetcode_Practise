@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 2 | 1 | 0 | 3 |
+| 2 | 2 | 0 | 4 |
 <!-- stats:end -->
 
 ## Problems
@@ -15,5 +15,6 @@ My solutions to LeetCode problems.
 |---|---|---|---|---|
 | 0066 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Array, Math | [Python](Easy/0066-plus-one/solution.py) |
 | 0197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | Database | [MySQL](Easy/0197-rising-temperature/solution.sql) |
+| 0204 | [Count Primes](https://leetcode.com/problems/count-primes/) | Medium | Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve | [Python](Medium/0204-count-primes/solution.py) |
 | 0647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Medium | Two Pointers, String, Dynamic Programming | [Python3](Medium/0647-palindromic-substrings/solution.py) |
 <!-- problems:end -->
