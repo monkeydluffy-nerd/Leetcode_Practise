@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 3 | 2 | 0 | 5 |
+| 4 | 2 | 0 | 6 |
 <!-- stats:end -->
 
 ## Problems
@@ -15,6 +15,7 @@ My solutions to LeetCode problems.
 |---|---|---|---|---|
 | 0066 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Array, Math | [Python](Easy/0066-plus-one/solution.py) |
 | 0197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | Database | [MySQL](Easy/0197-rising-temperature/solution.sql) |
+| 0202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm | [Python](Easy/0202-happy-number/solution.py) |
 | 0204 | [Count Primes](https://leetcode.com/problems/count-primes/) | Medium | Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve | [Python](Medium/0204-count-primes/solution.py) |
 | 0647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Medium | Two Pointers, String, Dynamic Programming | [Python3](Medium/0647-palindromic-substrings/solution.py) |
 | 1979 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | Easy | Array, Math, Number Theory, Euclidean Algorithm, Greatest Common Divisor | [Java](Easy/1979-find-greatest-common-divisor-of-array/solution.java) |
