@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 4 | 2 | 0 | 6 |
+| 4 | 3 | 0 | 7 |
 <!-- stats:end -->
 
 ## Problems
@@ -13,6 +13,7 @@ My solutions to LeetCode problems.
 <!-- problems:start -->
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
+| 0050 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Math, Recursion | [Java](Medium/0050-powx-n/solution.java) |
 | 0066 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Array, Math | [Python](Easy/0066-plus-one/solution.py) |
 | 0197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | Database | [MySQL](Easy/0197-rising-temperature/solution.sql) |
 | 0202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm | [Python](Easy/0202-happy-number/solution.py) |
