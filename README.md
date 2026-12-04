@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 5 | 3 | 0 | 8 |
+| 6 | 3 | 0 | 9 |
 <!-- stats:end -->
 
 ## Problems
@@ -21,4 +21,5 @@ My solutions to LeetCode problems.
 | 0647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Medium | Two Pointers, String, Dynamic Programming | [Python3](Medium/0647-palindromic-substrings/solution.py) |
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | Math | [Python3](Easy/1281-subtract-the-product-and-sum-of-digits-of-an-integer/solution.py) |
 | 1979 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | Easy | Array, Math, Number Theory, Euclidean Algorithm, Greatest Common Divisor | [Java](Easy/1979-find-greatest-common-divisor-of-array/solution.java) |
+| 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | Math | [Python](Easy/2520-count-the-digits-that-divide-a-number/solution.py) |
 <!-- problems:end -->
