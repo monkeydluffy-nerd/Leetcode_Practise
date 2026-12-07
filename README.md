@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 8 | 3 | 0 | 11 |
+| 9 | 3 | 0 | 12 |
 <!-- stats:end -->
 
 ## Problems
@@ -13,6 +13,7 @@ My solutions to LeetCode problems.
 <!-- problems:start -->
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
+| 0009 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math | [Python](Easy/0009-palindrome-number/solution.py) |
 | 0050 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Math, Recursion | [Java](Medium/0050-powx-n/solution.java) |
 | 0066 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Array, Math | [Python](Easy/0066-plus-one/solution.py) |
 | 0119 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) | Easy | Array, Dynamic Programming | [Python](Easy/0119-pascals-triangle-ii/solution.py) |
