@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 9 | 3 | 0 | 12 |
+| 9 | 4 | 0 | 13 |
 <!-- stats:end -->
 
 ## Problems
@@ -15,6 +15,7 @@ My solutions to LeetCode problems.
 |---|---|---|---|---|
 | 0009 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math | [Python](Easy/0009-palindrome-number/solution.py) |
 | 0050 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Math, Recursion | [Java](Medium/0050-powx-n/solution.java) |
+| 0055 | [Jump Game](https://leetcode.com/problems/jump-game/) | Medium | Array, Dynamic Programming, Greedy | [Java](Medium/0055-jump-game/solution.java) |
 | 0066 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Array, Math | [Python](Easy/0066-plus-one/solution.py) |
 | 0119 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) | Easy | Array, Dynamic Programming | [Python](Easy/0119-pascals-triangle-ii/solution.py) |
 | 0197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | Database | [MySQL](Easy/0197-rising-temperature/solution.sql) |
